@@ -2,7 +2,8 @@ Simple RPC uses a JSON based config system. When running the mod for the first t
 
 Below is the sample config file with an explanation of each section/item.
 
-`{
+```
+{
   "discordid": "762726289341677668", // The discord ID of the app to display. Shows Minecraft by default.
   "enabled": true, // Enable or disable the mod
   "init": { // This section is called after the mod is initialized.
@@ -65,7 +66,8 @@ Below is the sample config file with an explanation of each section/item.
     "smallImageKey": "mclogo",
     "smallImageText": "%mods% mods installed"
   }
-}`
+}
+```
 
 There are a couple of variables that can show some data from the game in your Rich Presence.
 
