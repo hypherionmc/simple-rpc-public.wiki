@@ -50,7 +50,7 @@ Below is the sample config file with an explanation of each section/item.
     "_comment": "This is called when the player is playing multi-player",
     "enabled": true,
     "state": "Playing online",
-    "description": "Playing on %server% (%ip) with %playercount% players",
+    "description": "Playing on %servername% (%ip%) with %players% players",
     "largeImageKey": "mclogo",
     "largeImageText": "It's Minecraft 1.16.3, but modded",
     "smallImageKey": "mclogo",
