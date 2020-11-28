@@ -1,0 +1,1 @@
+Simple RPC now allows for language detection in Minecraft, so If u decide for some reason u wanna play Minecraft in a different language, ur discord status can now be shown in that language. But ir requires some setup which is why this wiki exists.
